@@ -160,29 +160,17 @@ namespace QuanLyBanHang_New
             }
             MyInventoriesBegin.Datetime = dtNgayNhap.Value;
             MyInventoriesBegin.Staff_ID = Config._UserInfo.UserNameID;
-            SqlConnection Myconnection = new SqlConnection(Connection.GetConnectString());
-            Myconnection.Open();
-            SqlTransaction MyTransaction = Myconnection.BeginTransaction();
             if (_Status == 1)
             {
                 try
                 {
-                    new InventoriesBegin_Dao().InventoriesBegin_Insert(MyInventoriesBegin, MyTransaction);
-                    #region "Nhap kho"
-                    Inventories_Dto MyInventories = new Inventories_Dto();
-                    MyInventories.Warehouse_ID = MyInventoriesBegin.Warehouse_ID;
-                    MyInventories.Product_ID = MyInventoriesBegin.Product_ID;
-                    MyInventories.Quantity = MyInventoriesBegin.Quantity;
-                    new Inventories_Dao().Inventories_Insert(MyInventories, MyTransaction);
-                    MyTransaction.Commit();
+                    new InventoriesBegin_Dao().InventoriesBegin_Insert(MyInventoriesBegin);
                     MessageBox.Show("Lưu thành công", "Thông Báo", MessageBoxButtons.OK, MessageBoxIcon.Information);
-                    #endregion            
                     MySender_InventoriesBegin();
                 }
                 catch (Exception ex)
                 {
                     MessageBox.Show("Đã xẩy ra lỗi trong quá trình xử lý, hệ thống sẽ tự động hủy phiên giao dịch");
-                    MyTransaction.Rollback();
                 }
 
             }

@@ -57,30 +57,18 @@ namespace QuanLyBanHang_New
                 return;
             if (dgrDanhSachTonKhoDauKy.Rows.Count > 0)
             {
-                SqlConnection Myconnection = new SqlConnection(Connection.GetConnectString());
-                Myconnection.Open();
-                SqlTransaction MyTransaction = Myconnection.BeginTransaction();
+               
                 int Row = dgrDanhSachTonKhoDauKy.CurrentRow.Index;
                 int InventoriesBegin_ID = (int)dgrDanhSachTonKhoDauKy.Rows[Row].Cells["colInventoriesBegin_ID"].Value;
                 try
                 {
-                    InventoriesBegin_Dto MyInventories = new InventoriesBegin_Dao().Inventories_GetByID(InventoriesBegin_ID,MyTransaction);
-                    new InventoriesBegin_Dao().InventoriesBegin_Delete(InventoriesBegin_ID, MyTransaction);
-                    #region "Neu xoa phieu thi giam trong kho"
-                    decimal CurrentQuantity = 0;
-                    Inventories_Dto MyIntoriesItem = new Inventories_Dao().Inventories_GetQuantity( MyInventories.Warehouse_ID,MyInventories.Product_ID, MyTransaction);
-                    CurrentQuantity = MyIntoriesItem.Quantity;
-                    MyIntoriesItem.Quantity = CurrentQuantity - MyInventories.Quantity;
-                    new Inventories_Dao().Inventories_Update(MyIntoriesItem, MyTransaction);                
-                    #endregion
-                    MyTransaction.Commit();
+                    InventoriesBegin_Dto MyInventories = new InventoriesBegin_Dao().Inventories_GetByID(InventoriesBegin_ID);
+                    new InventoriesBegin_Dao().InventoriesBegin_Delete(InventoriesBegin_ID);
                     dgrDanhSachTonKhoDauKy.Rows.RemoveAt(Row);
                 }
                 catch (Exception ex)
                 {
                     MessageBox.Show("Đã xẩy ra lỗi trong quá trình xử lý, hệ thống sẽ tự động hủy phiên giao dịch" + ex.Message);
-                    MyTransaction.Rollback();
- 
                 }
                
             }
