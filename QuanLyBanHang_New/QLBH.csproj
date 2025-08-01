@@ -1,0 +1,1137 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{386A51BD-E7A3-4F7E-B76C-8F0E2FBDA049}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>QuanLyBanHang_New</RootNamespace>
+    <AssemblyName>QuanLyBanHang_New</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <TargetFrameworkProfile />
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>Logo32_32bit.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CheckBoxComboBox, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL" />
+    <Reference Include="DevComponents.DotNetBar.Schedule, Version=10.9.0.4, Culture=neutral, PublicKeyToken=c39c3242a43eee2b, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\DevComponents.DotNetBar.Schedule.dll</HintPath>
+    </Reference>
+    <Reference Include="DevComponents.DotNetBar.SuperGrid, Version=10.9.0.4, Culture=neutral, PublicKeyToken=c39c3242a43eee2b, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\DevComponents.DotNetBar.SuperGrid.dll</HintPath>
+    </Reference>
+    <Reference Include="DevComponents.DotNetBar2, Version=11.0.0.0, Culture=neutral, PublicKeyToken=c39c3242a43eee2b, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\DevComponents.DotNetBar2.dll</HintPath>
+    </Reference>
+    <Reference Include="DevComponents.Instrumentation, Version=10.9.0.4, Culture=neutral, PublicKeyToken=bc4a9d761ea44ef0, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\DevComponents.Instrumentation.dll</HintPath>
+    </Reference>
+    <Reference Include="DevComponents.TreeGX, Version=10.9.0.4, Culture=neutral, PublicKeyToken=cfcbd7476b2389d1, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\DevComponents.TreeGX.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Charts.v12.1.Core, Version=12.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Data.v12.1, Version=12.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.DemoReports.v12.1, Version=12.1.5.0, Culture=neutral, PublicKeyToken=4c3bc44151be4b47, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.PivotGrid.v12.1.Core, Version=12.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Printing.v12.1.Core, Version=12.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.RichEdit.v12.1.Core, Version=12.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Utils.v12.1, Version=12.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraBars.v12.1, Version=12.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraCharts.v12.1, Version=12.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraEditors.v12.1, Version=12.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraGrid.v12.1, Version=12.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraLayout.v12.1, Version=12.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraPivotGrid.v12.1, Version=12.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraPrinting.v12.1, Version=12.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraReports.v12.1, Version=12.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraTreeList.v12.1, Version=12.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="Microsoft.ApplicationBlocks.Data, Version=2.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\DataAcess\bin\Debug\Microsoft.ApplicationBlocks.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=6.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Newtonsoft.Json.13.0.3\lib\net40\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.Composition" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.IO, Version=4.1.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.IO.4.3.0\lib\net462\System.IO.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Runtime, Version=4.1.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.4.3.0\lib\net462\System.Runtime.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Algorithms, Version=4.2.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Cryptography.Algorithms.4.3.0\lib\net463\System.Security.Cryptography.Algorithms.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Encoding, Version=4.0.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Cryptography.Encoding.4.3.0\lib\net46\System.Security.Cryptography.Encoding.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Primitives, Version=4.0.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Cryptography.Primitives.4.3.0\lib\net46\System.Security.Cryptography.Primitives.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.X509Certificates, Version=4.1.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Cryptography.X509Certificates.4.3.0\lib\net461\System.Security.Cryptography.X509Certificates.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="frXeVanChuyen2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frXeVanChuyen2.Designer.cs">
+      <DependentUpon>frXeVanChuyen2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\Bao cao tong hop\frBaoCaoNhapXuatTon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\Bao cao tong hop\frBaoCaoNhapXuatTon.Designer.cs">
+      <DependentUpon>frBaoCaoNhapXuatTon.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\Bao cao tong hop\frDanhSachGiaVon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\Bao cao tong hop\frDanhSachGiaVon.Designer.cs">
+      <DependentUpon>frDanhSachGiaVon.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\frXeVanChuyen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\frXeVanChuyen.designer.cs">
+      <DependentUpon>frXeVanChuyen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\frChuyenDon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\frChuyenDon.designer.cs">
+      <DependentUpon>frChuyenDon.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\frChuyenChiNhanh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\frChuyenChiNhanh.Designer.cs">
+      <DependentUpon>frChuyenChiNhanh.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\frDanhSachLogHeThong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\frDanhSachLogHeThong.Designer.cs">
+      <DependentUpon>frDanhSachLogHeThong.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\frQLHoaDonBanHangDaXoa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\frQLHoaDonBanHangDaXoa.Designer.cs">
+      <DependentUpon>frQLHoaDonBanHangDaXoa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\frUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\frUser.designer.cs">
+      <DependentUpon>frUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\frBaoCaoQuyTienMat.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\frBaoCaoQuyTienMat.Designer.cs">
+      <DependentUpon>frBaoCaoQuyTienMat.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\Bao cao tong hop\frBaoCaoTongHop.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\Bao cao tong hop\frBaoCaoTongHop.Designer.cs">
+      <DependentUpon>frBaoCaoTongHop.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QL Chi Noi Bo\ChiNoiBo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QL Chi Noi Bo\ChiNoiBo.Designer.cs">
+      <DependentUpon>ChiNoiBo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QL Chi Noi Bo\DanhSachChiNoiBo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QL Chi Noi Bo\DanhSachChiNoiBo.Designer.cs">
+      <DependentUpon>DanhSachChiNoiBo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\frDanhSachUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\frDanhSachUser.Designer.cs">
+      <DependentUpon>frDanhSachUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QL Chi Noi Bo\DanhSachThuNoiBo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QL Chi Noi Bo\DanhSachThuNoiBo.designer.cs">
+      <DependentUpon>DanhSachThuNoiBo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QL Chi Noi Bo\ThuNoiBo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QL Chi Noi Bo\ThuNoiBo.designer.cs">
+      <DependentUpon>ThuNoiBo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLBan hang\frChamSocKhachHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLBan hang\frChamSocKhachHang.Designer.cs">
+      <DependentUpon>frChamSocKhachHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLDanh muc\frChiNhanh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLDanh muc\frChiNhanh.designer.cs">
+      <DependentUpon>frChiNhanh.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHang tra kho\frDanhDachPhieuNhanTienNCC.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHang tra kho\frDanhDachPhieuNhanTienNCC.Designer.cs">
+      <DependentUpon>frDanhDachPhieuNhanTienNCC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHang tra kho\frNhanTienNCC.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHang tra kho\frNhanTienNCC.Designer.cs">
+      <DependentUpon>frNhanTienNCC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHang tra kho\frQLHangTraNhaCungCap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHang tra kho\frQLHangTraNhaCungCap.Designer.cs">
+      <DependentUpon>frQLHangTraNhaCungCap.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHang tra kho\frHangTraNhaCungCap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHang tra kho\frHangTraNhaCungCap.Designer.cs">
+      <DependentUpon>frHangTraNhaCungCap.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxDanhSachPhieuTraHang.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxDanhSachPhieuTraHang.Designer.cs">
+      <DependentUpon>rptxDanhSachPhieuTraHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxNhapXuatTon.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxNhapXuatTon.Designer.cs">
+      <DependentUpon>rptxNhapXuatTon.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxBaoCaoHDSXKD.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxBaoCaoHDSXKD.designer.cs">
+      <DependentUpon>rptxBaoCaoHDSXKD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxBaoCaoThuNoiBo.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxBaoCaoThuNoiBo.designer.cs">
+      <DependentUpon>rptxBaoCaoThuNoiBo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxDanhSachPhieuMuaHang.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxDanhSachPhieuMuaHang.Designer.cs">
+      <DependentUpon>rptxDanhSachPhieuMuaHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxDanhSachPhieuNhanTienNCC.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxDanhSachPhieuNhanTienNCC.Designer.cs">
+      <DependentUpon>rptxDanhSachPhieuNhanTienNCC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxDanhSachPhieuChiNCC.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxDanhSachPhieuChiNCC.Designer.cs">
+      <DependentUpon>rptxDanhSachPhieuChiNCC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxDanhSachPhieuChiKH.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxDanhSachPhieuChiKH.Designer.cs">
+      <DependentUpon>rptxDanhSachPhieuChiKH.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxDanhSachPhieuThu.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxDanhSachPhieuThu.Designer.cs">
+      <DependentUpon>rptxDanhSachPhieuThu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxChiTietCongNoNCC.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxChiTietCongNoNCC.Designer.cs">
+      <DependentUpon>rptxChiTietCongNoNCC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxPhieuBanHang.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxPhieuBanHang.Designer.cs">
+      <DependentUpon>rptxPhieuBanHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxPhieuNhanTienNCC.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxPhieuNhanTienNCC.Designer.cs">
+      <DependentUpon>rptxPhieuNhanTienNCC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxPhieuThuNoiBo.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxPhieuThuNoiBo.Designer.cs">
+      <DependentUpon>rptxPhieuThuNoiBo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxPhieuTraHangNCC.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxPhieuTraHangNCC.Designer.cs">
+      <DependentUpon>rptxPhieuTraHangNCC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxDanhSachPhieuBanHang.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxDanhSachPhieuBanHang.Designer.cs">
+      <DependentUpon>rptxDanhSachPhieuBanHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxDanhSachKhachHang.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxDanhSachKhachHang.Designer.cs">
+      <DependentUpon>rptxDanhSachKhachHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxBaoCaoChiNoiBo.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxBaoCaoChiNoiBo.designer.cs">
+      <DependentUpon>rptxBaoCaoChiNoiBo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxPhieuNhapHangNoiBo.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxPhieuNhapHangNoiBo.Designer.cs">
+      <DependentUpon>rptxPhieuNhapHangNoiBo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxPhieuXuatKhoNoiBo.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxPhieuXuatKhoNoiBo.Designer.cs">
+      <DependentUpon>rptxPhieuXuatKhoNoiBo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxPhieuChiNoiBo.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxPhieuChiNoiBo.Designer.cs">
+      <DependentUpon>rptxPhieuChiNoiBo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxBaoCaoTongHopChiTiet.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxBaoCaoTongHopChiTiet.Designer.cs">
+      <DependentUpon>rptxBaoCaoTongHopChiTiet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLMua hang\frDanhSachDuNoDauKyBenMua.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLMua hang\frDanhSachDuNoDauKyBenMua.Designer.cs">
+      <DependentUpon>frDanhSachDuNoDauKyBenMua.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLMua hang\frDuNoDauKyBenBan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLMua hang\frDuNoDauKyBenBan.Designer.cs">
+      <DependentUpon>frDuNoDauKyBenBan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\frThoiGian.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\frThoiGian.designer.cs">
+      <DependentUpon>frThoiGian.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLMua hang\frDanSachCongNoNCC.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLMua hang\frDanSachCongNoNCC.Designer.cs">
+      <DependentUpon>frDanSachCongNoNCC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLSo du dau ky\frDanhSachTonKhoDauKy.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLSo du dau ky\frDanhSachTonKhoDauKy.Designer.cs">
+      <DependentUpon>frDanhSachTonKhoDauKy.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLSo du dau ky\frTonKhoDauKy.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLSo du dau ky\frTonKhoDauKy.Designer.cs">
+      <DependentUpon>frTonKhoDauKy.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLSo du dau ky\frDanhSachDuNoDauKy.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLSo du dau ky\frDanhSachDuNoDauKy.Designer.cs">
+      <DependentUpon>frDanhSachDuNoDauKy.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLSo du dau ky\frDuNoDauKy.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLSo du dau ky\frDuNoDauKy.Designer.cs">
+      <DependentUpon>frDuNoDauKy.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLBan hang\frChiTietCongNo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLBan hang\frChiTietCongNo.Designer.cs">
+      <DependentUpon>frChiTietCongNo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHang tra kho\frDanhSachPhieuChiHangTraLai.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHang tra kho\frDanhSachPhieuChiHangTraLai.Designer.cs">
+      <DependentUpon>frDanhSachPhieuChiHangTraLai.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHang tra kho\frPhieuChiHangKhachTraLai.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHang tra kho\frPhieuChiHangKhachTraLai.Designer.cs">
+      <DependentUpon>frPhieuChiHangKhachTraLai.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHang tra kho\frQLHangKhachTra.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHang tra kho\frQLHangKhachTra.Designer.cs">
+      <DependentUpon>frQLHangKhachTra.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLKho hang\frDanSachTonKho.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLKho hang\frDanSachTonKho.Designer.cs">
+      <DependentUpon>frDanSachTonKho.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLBan hang\frDanhSachCongNo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLBan hang\frDanhSachCongNo.Designer.cs">
+      <DependentUpon>frDanhSachCongNo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHang tra kho\frHangKhachTra.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHang tra kho\frHangKhachTra.Designer.cs">
+      <DependentUpon>frHangKhachTra.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLMua hang\frDanhSachPhieuChi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLMua hang\frDanhSachPhieuChi.Designer.cs">
+      <DependentUpon>frDanhSachPhieuChi.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLMua hang\frPhieuChi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLMua hang\frPhieuChi.Designer.cs">
+      <DependentUpon>frPhieuChi.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLBan hang\frDanhSachPhieuThu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLBan hang\frDanhSachPhieuThu.Designer.cs">
+      <DependentUpon>frDanhSachPhieuThu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLBan hang\frPhieuthu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLBan hang\frPhieuthu.Designer.cs">
+      <DependentUpon>frPhieuthu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLMua hang\frMuaHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLMua hang\frMuaHang.Designer.cs">
+      <DependentUpon>frMuaHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLMua hang\frQLHoaDonMuaHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLMua hang\frQLHoaDonMuaHang.Designer.cs">
+      <DependentUpon>frQLHoaDonMuaHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLDanh muc\frDanhSachNhaCungCap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLDanh muc\frDanhSachNhaCungCap.designer.cs">
+      <DependentUpon>frDanhSachNhaCungCap.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLDanh muc\frNhaCungCap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLDanh muc\frNhaCungCap.Designer.cs">
+      <DependentUpon>frNhaCungCap.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLDanh muc\frDanhSachKhachHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLDanh muc\frDanhSachKhachHang.designer.cs">
+      <DependentUpon>frDanhSachKhachHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLDanh muc\frKhachHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLDanh muc\frKhachHang.Designer.cs">
+      <DependentUpon>frKhachHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLBan hang\frQLHoaDonBanHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLBan hang\frQLHoaDonBanHang.Designer.cs">
+      <DependentUpon>frQLHoaDonBanHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLDanh muc\frChangedPassword.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLDanh muc\frChangedPassword.designer.cs">
+      <DependentUpon>frChangedPassword.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLDanh muc\frLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLDanh muc\frLogin.designer.cs">
+      <DependentUpon>frLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLDanh muc\frThongTinCongTy.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLDanh muc\frThongTinCongTy.Designer.cs">
+      <DependentUpon>frThongTinCongTy.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\frView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\frView.Designer.cs">
+      <DependentUpon>frView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLKho hang\frDanhSachKho.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLKho hang\frDanhSachKho.Designer.cs">
+      <DependentUpon>frDanhSachKho.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLDanh muc\frDanhSachMatHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLDanh muc\frDanhSachMatHang.designer.cs">
+      <DependentUpon>frDanhSachMatHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLBan hang\frBanHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLBan hang\frBanHang.Designer.cs">
+      <DependentUpon>frBanHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\frMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\frMain.Designer.cs">
+      <DependentUpon>frMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLDanh muc\frDanhMuc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLDanh muc\frDanhMuc.designer.cs">
+      <DependentUpon>frDanhMuc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLDanh muc\frDanhSachDanhMuc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLDanh muc\frDanhSachDanhMuc.designer.cs">
+      <DependentUpon>frDanhSachDanhMuc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLDanh muc\frLoaiDanhMuc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLDanh muc\frLoaiDanhMuc.designer.cs">
+      <DependentUpon>frLoaiDanhMuc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLDanh muc\frMatHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLDanh muc\frMatHang.Designer.cs">
+      <DependentUpon>frMatHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLKho hang\frKho.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLKho hang\frKho.Designer.cs">
+      <DependentUpon>frKho.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxPhieuChi.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxPhieuChi.Designer.cs">
+      <DependentUpon>rptxPhieuChi.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxChiTietCongNoKhachHang.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxChiTietCongNoKhachHang.Designer.cs">
+      <DependentUpon>rptxChiTietCongNoKhachHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxPhieuChiKhachKhang.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxPhieuChiKhachKhang.Designer.cs">
+      <DependentUpon>rptxPhieuChiKhachKhang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxPhieuMuaHang.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxPhieuMuaHang.Designer.cs">
+      <DependentUpon>rptxPhieuMuaHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxDanhSachCongNoNCC.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxDanhSachCongNoNCC.Designer.cs">
+      <DependentUpon>rptxDanhSachCongNoNCC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="GUI\QLDanh muc\Register.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\QLDanh muc\Register.designer.cs">
+      <DependentUpon>Register.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxPhieuBanLe.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxPhieuBanLe.Designer.cs">
+      <DependentUpon>rptxPhieuBanLe.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxPhieuThu.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxPhieuThu.Designer.cs">
+      <DependentUpon>rptxPhieuThu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxPhieuXuatKho.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxPhieuXuatKho.Designer.cs">
+      <DependentUpon>rptxPhieuXuatKho.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxDanhSachCongNo.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxDanhSachCongNo.Designer.cs">
+      <DependentUpon>rptxDanhSachCongNo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxPhieuTraHang.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxPhieuTraHang.Designer.cs">
+      <DependentUpon>rptxPhieuTraHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxDanhSachHangTonKho.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxDanhSachHangTonKho.Designer.cs">
+      <DependentUpon>rptxDanhSachHangTonKho.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxBaoCaoTongHop.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxBaoCaoTongHop.Designer.cs">
+      <DependentUpon>rptxBaoCaoTongHop.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxBaoCaoQuyTienMat.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxBaoCaoQuyTienMat.designer.cs">
+      <DependentUpon>rptxBaoCaoQuyTienMat.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxDanhSachChiTietHoaDon.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="GUI\QLHoa Don Chung Tu\rptxDanhSachChiTietHoaDon.Designer.cs" />
+    <EmbeddedResource Include="frXeVanChuyen2.resx">
+      <DependentUpon>frXeVanChuyen2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\Bao cao tong hop\frBaoCaoNhapXuatTon.resx">
+      <DependentUpon>frBaoCaoNhapXuatTon.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\Bao cao tong hop\frDanhSachGiaVon.resx">
+      <DependentUpon>frDanhSachGiaVon.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\frXeVanChuyen.resx">
+      <DependentUpon>frXeVanChuyen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\frChuyenDon.resx">
+      <DependentUpon>frChuyenDon.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\frChuyenChiNhanh.resx">
+      <DependentUpon>frChuyenChiNhanh.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\frDanhSachLogHeThong.resx">
+      <DependentUpon>frDanhSachLogHeThong.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\frQLHoaDonBanHangDaXoa.resx">
+      <DependentUpon>frQLHoaDonBanHangDaXoa.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\frUser.resx">
+      <DependentUpon>frUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\frBaoCaoQuyTienMat.resx">
+      <DependentUpon>frBaoCaoQuyTienMat.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\Bao cao tong hop\frBaoCaoTongHop.resx">
+      <DependentUpon>frBaoCaoTongHop.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QL Chi Noi Bo\ChiNoiBo.resx">
+      <DependentUpon>ChiNoiBo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QL Chi Noi Bo\DanhSachChiNoiBo.resx">
+      <DependentUpon>DanhSachChiNoiBo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\frDanhSachUser.resx">
+      <DependentUpon>frDanhSachUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QL Chi Noi Bo\DanhSachThuNoiBo.resx">
+      <DependentUpon>DanhSachThuNoiBo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QL Chi Noi Bo\ThuNoiBo.resx">
+      <DependentUpon>ThuNoiBo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLBan hang\frChamSocKhachHang.resx">
+      <DependentUpon>frChamSocKhachHang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLDanh muc\frChiNhanh.resx">
+      <DependentUpon>frChiNhanh.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHang tra kho\frDanhDachPhieuNhanTienNCC.resx">
+      <DependentUpon>frDanhDachPhieuNhanTienNCC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHang tra kho\frNhanTienNCC.resx">
+      <DependentUpon>frNhanTienNCC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHang tra kho\frQLHangTraNhaCungCap.resx">
+      <DependentUpon>frQLHangTraNhaCungCap.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHang tra kho\frHangTraNhaCungCap.resx">
+      <DependentUpon>frHangTraNhaCungCap.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHoa Don Chung Tu\rptxDanhSachPhieuTraHang.resx">
+      <DependentUpon>rptxDanhSachPhieuTraHang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHoa Don Chung Tu\rptxNhapXuatTon.resx">
+      <DependentUpon>rptxNhapXuatTon.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHoa Don Chung Tu\rptxBaoCaoHDSXKD.resx">
+      <DependentUpon>rptxBaoCaoHDSXKD.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHoa Don Chung Tu\rptxBaoCaoThuNoiBo.resx">
+      <DependentUpon>rptxBaoCaoThuNoiBo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHoa Don Chung Tu\rptxDanhSachPhieuMuaHang.resx">
+      <DependentUpon>rptxDanhSachPhieuMuaHang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHoa Don Chung Tu\rptxDanhSachPhieuNhanTienNCC.resx">
+      <DependentUpon>rptxDanhSachPhieuNhanTienNCC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHoa Don Chung Tu\rptxDanhSachPhieuChiNCC.resx">
+      <DependentUpon>rptxDanhSachPhieuChiNCC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHoa Don Chung Tu\rptxDanhSachPhieuChiKH.resx">
+      <DependentUpon>rptxDanhSachPhieuChiKH.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHoa Don Chung Tu\rptxDanhSachPhieuThu.resx">
+      <DependentUpon>rptxDanhSachPhieuThu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHoa Don Chung Tu\rptxChiTietCongNoNCC.resx">
+      <DependentUpon>rptxChiTietCongNoNCC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHoa Don Chung Tu\rptxPhieuBanHang.resx">
+      <DependentUpon>rptxPhieuBanHang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHoa Don Chung Tu\rptxPhieuNhanTienNCC.resx">
+      <DependentUpon>rptxPhieuNhanTienNCC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHoa Don Chung Tu\rptxPhieuThuNoiBo.resx">
+      <DependentUpon>rptxPhieuThuNoiBo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHoa Don Chung Tu\rptxPhieuTraHangNCC.resx">
+      <DependentUpon>rptxPhieuTraHangNCC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHoa Don Chung Tu\rptxDanhSachPhieuBanHang.resx">
+      <DependentUpon>rptxDanhSachPhieuBanHang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHoa Don Chung Tu\rptxDanhSachKhachHang.resx">
+      <DependentUpon>rptxDanhSachKhachHang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHoa Don Chung Tu\rptxBaoCaoChiNoiBo.resx">
+      <DependentUpon>rptxBaoCaoChiNoiBo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHoa Don Chung Tu\rptxPhieuNhapHangNoiBo.resx">
+      <DependentUpon>rptxPhieuNhapHangNoiBo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHoa Don Chung Tu\rptxPhieuXuatKhoNoiBo.resx">
+      <DependentUpon>rptxPhieuXuatKhoNoiBo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHoa Don Chung Tu\rptxPhieuChiNoiBo.resx">
+      <DependentUpon>rptxPhieuChiNoiBo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHoa Don Chung Tu\rptxBaoCaoTongHopChiTiet.resx">
+      <DependentUpon>rptxBaoCaoTongHopChiTiet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLMua hang\frDanhSachDuNoDauKyBenMua.resx">
+      <DependentUpon>frDanhSachDuNoDauKyBenMua.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLMua hang\frDuNoDauKyBenBan.resx">
+      <DependentUpon>frDuNoDauKyBenBan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\frThoiGian.resx">
+      <DependentUpon>frThoiGian.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLMua hang\frDanSachCongNoNCC.resx">
+      <DependentUpon>frDanSachCongNoNCC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLSo du dau ky\frDanhSachTonKhoDauKy.resx">
+      <DependentUpon>frDanhSachTonKhoDauKy.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLSo du dau ky\frTonKhoDauKy.resx">
+      <DependentUpon>frTonKhoDauKy.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLSo du dau ky\frDanhSachDuNoDauKy.resx">
+      <DependentUpon>frDanhSachDuNoDauKy.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLSo du dau ky\frDuNoDauKy.resx">
+      <DependentUpon>frDuNoDauKy.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLBan hang\frChiTietCongNo.resx">
+      <DependentUpon>frChiTietCongNo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHang tra kho\frDanhSachPhieuChiHangTraLai.resx">
+      <DependentUpon>frDanhSachPhieuChiHangTraLai.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHang tra kho\frPhieuChiHangKhachTraLai.resx">
+      <DependentUpon>frPhieuChiHangKhachTraLai.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHang tra kho\frQLHangKhachTra.resx">
+      <DependentUpon>frQLHangKhachTra.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLKho hang\frDanSachTonKho.resx">
+      <DependentUpon>frDanSachTonKho.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLBan hang\frDanhSachCongNo.resx">
+      <DependentUpon>frDanhSachCongNo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHang tra kho\frHangKhachTra.resx">
+      <DependentUpon>frHangKhachTra.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLMua hang\frDanhSachPhieuChi.resx">
+      <DependentUpon>frDanhSachPhieuChi.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLMua hang\frPhieuChi.resx">
+      <DependentUpon>frPhieuChi.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLBan hang\frDanhSachPhieuThu.resx">
+      <DependentUpon>frDanhSachPhieuThu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLBan hang\frPhieuthu.resx">
+      <DependentUpon>frPhieuthu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLMua hang\frMuaHang.resx">
+      <DependentUpon>frMuaHang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLMua hang\frQLHoaDonMuaHang.resx">
+      <DependentUpon>frQLHoaDonMuaHang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLDanh muc\frDanhSachNhaCungCap.resx">
+      <DependentUpon>frDanhSachNhaCungCap.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLDanh muc\frNhaCungCap.resx">
+      <DependentUpon>frNhaCungCap.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLDanh muc\frKhachHang.resx">
+      <DependentUpon>frKhachHang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLDanh muc\frDanhSachKhachHang.resx">
+      <DependentUpon>frDanhSachKhachHang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLBan hang\frQLHoaDonBanHang.resx">
+      <DependentUpon>frQLHoaDonBanHang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLDanh muc\frChangedPassword.resx">
+      <DependentUpon>frChangedPassword.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLDanh muc\frLogin.resx">
+      <DependentUpon>frLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLDanh muc\frThongTinCongTy.resx">
+      <DependentUpon>frThongTinCongTy.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\frView.resx">
+      <DependentUpon>frView.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLKho hang\frDanhSachKho.resx">
+      <DependentUpon>frDanhSachKho.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLDanh muc\frDanhSachMatHang.resx">
+      <DependentUpon>frDanhSachMatHang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLBan hang\frBanHang.resx">
+      <DependentUpon>frBanHang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\frMain.resx">
+      <DependentUpon>frMain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLDanh muc\frDanhMuc.resx">
+      <DependentUpon>frDanhMuc.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLDanh muc\frDanhSachDanhMuc.resx">
+      <DependentUpon>frDanhSachDanhMuc.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLDanh muc\frLoaiDanhMuc.resx">
+      <DependentUpon>frLoaiDanhMuc.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLDanh muc\frMathang.resx">
+      <DependentUpon>frMatHang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLKho hang\frKho.resx">
+      <DependentUpon>frKho.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHoa Don Chung Tu\rptxPhieuChi.resx">
+      <DependentUpon>rptxPhieuChi.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHoa Don Chung Tu\rptxChiTietCongNoKhachHang.resx">
+      <DependentUpon>rptxChiTietCongNoKhachHang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHoa Don Chung Tu\rptxPhieuChiKhachKhang.resx">
+      <DependentUpon>rptxPhieuChiKhachKhang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHoa Don Chung Tu\rptxPhieuMuaHang.resx">
+      <DependentUpon>rptxPhieuMuaHang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHoa Don Chung Tu\rptxDanhSachCongNoNCC.resx">
+      <DependentUpon>rptxDanhSachCongNoNCC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\licenses.licx" />
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="GUI\QLDanh muc\Register.resx">
+      <DependentUpon>Register.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHoa Don Chung Tu\rptxPhieuBanLe.resx">
+      <DependentUpon>rptxPhieuBanLe.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHoa Don Chung Tu\rptxPhieuThu.resx">
+      <DependentUpon>rptxPhieuThu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHoa Don Chung Tu\rptxPhieuXuatKho.resx">
+      <DependentUpon>rptxPhieuXuatKho.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHoa Don Chung Tu\rptxDanhSachCongNo.resx">
+      <DependentUpon>rptxDanhSachCongNo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHoa Don Chung Tu\rptxPhieuTraHang.resx">
+      <DependentUpon>rptxPhieuTraHang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHoa Don Chung Tu\rptxDanhSachHangTonKho.resx">
+      <DependentUpon>rptxDanhSachHangTonKho.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHoa Don Chung Tu\rptxBaoCaoTongHop.resx">
+      <DependentUpon>rptxBaoCaoTongHop.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHoa Don Chung Tu\rptxBaoCaoQuyTienMat.resx">
+      <DependentUpon>rptxBaoCaoQuyTienMat.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\QLHoa Don Chung Tu\rptxDanhSachChiTietHoaDon.resx" />
+    <None Include="app.config" />
+    <None Include="bin\Debug\QuanLyBanHang_New.vshost.exe.manifest" />
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="bin\Debug\Business.dll" />
+    <Content Include="bin\Debug\Business.pdb" />
+    <Content Include="bin\Debug\ConnecString.txt" />
+    <Content Include="bin\Debug\DataAcess.dll" />
+    <Content Include="bin\Debug\DataAcess.pdb" />
+    <Content Include="bin\Debug\DevComponents.DotNetBar.Schedule.dll" />
+    <Content Include="bin\Debug\DevComponents.DotNetBar.SuperGrid.dll" />
+    <Content Include="bin\Debug\DevComponents.DotNetBar2.dll" />
+    <Content Include="bin\Debug\DevComponents.Instrumentation.dll" />
+    <Content Include="bin\Debug\DevComponents.TreeGX.dll" />
+    <Content Include="bin\Debug\Dto.dll" />
+    <Content Include="bin\Debug\Dto.pdb" />
+    <Content Include="bin\Debug\Licenses.dll" />
+    <Content Include="bin\Debug\Microsoft.ApplicationBlocks.Data.dll" />
+    <Content Include="bin\Debug\QuanLyBanHang_New.exe" />
+    <Content Include="bin\Debug\QuanLyBanHang_New.pdb" />
+    <Content Include="bin\Debug\QuanLyBanHang_New.vshost.exe" />
+    <Content Include="Icon\Logo32_32bit.ico" />
+    <None Include="Images\32px-Crystal_Clear_action_editdelete.png" />
+    <Content Include="Images\anhquytrinh.jpg" />
+    <Content Include="Logo32_32bit.ico" />
+    <None Include="Images\gt_BanHang_01.png" />
+    <None Include="Images\Provider.png" />
+    <None Include="Images\print1.png" />
+    <None Include="Images\CongNo.png" />
+    <Content Include="Images\Hoadonmuahang.png" />
+    <None Include="Images\TraTien.png" />
+    <None Include="Images\tonkho.png" />
+    <None Include="Images\TienTraKH.png" />
+    <None Include="Images\TotalReport.png" />
+    <Content Include="Images\True.png" />
+    <Content Include="Images\CompanyInfo.png" />
+    <Content Include="Images\danhsachnguoidung.png" />
+    <Content Include="Images\phanquyen.png" />
+    <Content Include="Images\Product.png" />
+    <Content Include="Images\Danhmuc.png" />
+    <Content Include="Images\Login.png" />
+    <Content Include="Images\Tao.png" />
+    <Content Include="Images\password.png" />
+    <Content Include="Images\Logout.png" />
+    <Content Include="Images\exit.png" />
+    <Content Include="Images\Setting.png" />
+    <Content Include="Images\DowloadDatabase.png" />
+    <Content Include="Images\UpDatabase.png" />
+    <Content Include="Images\Report.png" />
+    <Content Include="Images\add.png" />
+    <Content Include="Images\Addnew.png" />
+    <Content Include="Images\delete.png" />
+    <Content Include="Images\print.png" />
+    <Content Include="Images\Dinhmuc.png" />
+    <Content Include="Images\database.png" />
+    <Content Include="Images\Edit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Business\Business.csproj">
+      <Project>{592fce6a-86da-4126-b36d-091e9574e374}</Project>
+      <Name>Business</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DataAcess\DataAccess.csproj">
+      <Project>{4D769526-6A2A-4177-852F-5CC3B131131A}</Project>
+      <Name>DataAccess</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Dto\Dto.csproj">
+      <Project>{BF5F43F8-ADA0-4306-8A3F-F49D270C10F8}</Project>
+      <Name>Dto</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="bin\Release\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
