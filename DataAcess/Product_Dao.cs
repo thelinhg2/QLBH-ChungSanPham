@@ -30,7 +30,7 @@ namespace DataAcess
 
         public DataTable GetNames(int Group_ID, int Product_ID = 0, int ChiNhanhID = 0,int IsDelete=0)
         {
-            string sql = string.Format("Select Product_ID, Product_Name From TIENTIEN_QLBH_Product Where (Group_ID={0} Or 0={0}) And ChiNhanhID={1} And IsDelete={2}", Group_ID, ChiNhanhID,0);
+            string sql = string.Format("Select Product_ID, Product_Name From TIENTIEN_QLBH_Product Where (Group_ID={0} Or 0={0}) And IsDelete={2}", Group_ID, ChiNhanhID,0);
             return SqlHelper.ExecuteDataset(Services.ConnString, CommandType.Text, sql).Tables[0];
         }
         public Product_Dto GetByProductName(string ProductName, int ChiNhanhID = 0, int IsDelete = 0)

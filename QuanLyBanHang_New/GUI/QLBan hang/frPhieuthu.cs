@@ -177,12 +177,7 @@ namespace QuanLyBanHang_New
         }
         private void Load_KhachHang()
         {
-            DataTable mytb = new Customer_Dao().Customer_GetByChiNhanh((int)cbChiNhanh.SelectedValue, "Customer_Name,Customer_ID,Code");
-            for (int i = 0; i < mytb.Rows.Count; i++)
-            {
-                mytb.Rows[i]["Customer_Name"] = mytb.Rows[i]["Customer_Name"] + " - Mã KH:" + mytb.Rows[i]["Code"];
-                //listCustomer[i].Customer_Name = listCustomer[i].Customer_Name + " - Mã KH:" + listCustomer[i].Customer_ID;
-            }
+            DataTable mytb = new Customer_Dao().Customer_GetMaByChiNhanhID((int)cbChiNhanh.SelectedValue);
             cboKhachHang.DisplayMember = "Customer_Name";
             cboKhachHang.ValueMember = "Customer_ID";
             cboKhachHang.DataSource = mytb;

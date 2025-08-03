@@ -6,6 +6,7 @@ using System.Data;
 using System.Data.SqlClient;
 using Dto;
 using Microsoft.ApplicationBlocks.Data;
+using Business;
 
 namespace DataAcess
 {
@@ -40,7 +41,7 @@ namespace DataAcess
             {
                 denNgay = new DateTime(9999, 1, 1);
             }
-            return CBO.FillCollection<ReturnPayment_Dto>((IDataReader)SqlHelper.ExecuteReader(Connection.GetConnectString(), "TIENTIEN_QLBH_ReturnPayment_GetByCustomer_ID", Customer_ID, tuNgay, denNgay));
+            return CBO.FillCollection<ReturnPayment_Dto>((IDataReader)SqlHelper.ExecuteReader(Connection.GetConnectString(), "TIENTIEN_QLBH_ReturnPayment_GetByCustomer_ID", Customer_ID, tuNgay, denNgay,Config.ChiNhanhID));
         }
         public ReturnPayment_Dto ReturnPayment_GetByID(int ReturnPayment_ID)
         {

@@ -94,7 +94,7 @@ namespace DataAcess
             {
                 denNgay = new DateTime(9999, 1, 1);
             }
-            return SqlHelper.ExecuteDataset(Connection.GetConnectString(), "TIENTIEN_QLBH_Export_ReportByCustomerID", CustomerID, tuNgay, denNgay).Tables[0];
+            return SqlHelper.ExecuteDataset(Connection.GetConnectString(), "TIENTIEN_QLBH_Export_ReportByCustomerID", CustomerID, tuNgay, denNgay,Config.ChiNhanhID).Tables[0];
         }
 
         public DataTable Export_ReportByDate(DateTime FromDate, DateTime ToDate, int Form_Payment = 0, int WarehouseID = 0, bool IsDelete = false, bool IsDeleteByAdmin = false, int ChiNhanhID = 0)

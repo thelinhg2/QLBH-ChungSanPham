@@ -163,7 +163,8 @@ namespace QuanLyBanHang_New
             else
             {
                 MyDebtsBegin.Total_Payment = SoTien;
-            }          
+            }     
+            
             if (new DebtsBegin_Dao().DebtsBegin_CheckNumber(txtSoPhieu.Text.Trim())==0 && _Status != 2)
             {
                 txtSoPhieu.Focus();

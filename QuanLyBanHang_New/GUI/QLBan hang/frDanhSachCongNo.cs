@@ -132,12 +132,7 @@ namespace QuanLyBanHang_New
 
         private void btnTimKiem_Click(object sender, EventArgs e)
         {
-            List_Dto checkQuyen = new List_Dao().List_GetByName("Xuất báo cáo công nợ");
-            if (checkQuyen.Status == false)
-            {
-                MessageBox.Show("Bạn không có quyền xuất báo cáo");
-                return;
-            }
+
             if (dtTuNgay2.Text.Trim() == "" || dtDenNgay2.Text.Trim() == "")
             {
                 MessageBox.Show("Bạn chưa chọn ngày");
@@ -244,6 +239,43 @@ namespace QuanLyBanHang_New
             {
                 MessageBox.Show(ex.ToString());
             }
+        }
+
+        private void btnChuyenCongNo_Click(object sender, EventArgs e)
+        {
+            if(dgrDanhSachCongNo.Rows.Count>0)
+            {
+              for(int i=0;i<dgrDanhSachCongNo.Rows.Count;i++)
+                {
+                    int Row = i;
+                    int Customer_ID = (int)dgrDanhSachCongNo.Rows[Row].Cells["colCustomer_ID"].Value;
+                    decimal TotalDebts = (decimal)dgrDanhSachCongNo.Rows[Row].Cells["colDebt"].Value;
+                    string sophieu = new DebtsBegin_Dao().DebtsBegin_AutoNumber();
+
+                    var objDebit = new DebtsBegin_Dto();
+                    objDebit.Customer_ID = Customer_ID;
+                    objDebit.Datetime_Bill = Config._DatetimeNow;
+                    objDebit.Notes = "Chuyển công nợ sang chi nhánh mới";
+                    objDebit.ChiNhanhID = 413;
+                    objDebit.Bill_Number = sophieu;
+
+                    if (TotalDebts>-1)
+                    {
+                        objDebit.Total_Amount = TotalDebts;
+                    }
+                    else
+                    {
+                        objDebit.Total_Payment = Math.Abs(TotalDebts);
+                    }
+                    new DebtsBegin_Dao().DebtsBegin_Insert(objDebit);
+                }
+                MessageBox.Show("Đã chuyển công nợ thành công");
+            }
+            else
+            {
+                MessageBox.Show("Không có dữ liệu để chuyển công nợ");
+                return; 
+            }    
         }
     }
 }

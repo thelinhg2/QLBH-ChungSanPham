@@ -92,12 +92,7 @@ namespace QuanLyBanHang_New
 
         private void btnXem_Click_1(object sender, EventArgs e)
         {
-            List_Dto checkQuyen = new List_Dao().List_GetByName("Xuất báo cáo tổng hợp");
-            if (checkQuyen.Status == false)
-            {
-                MessageBox.Show("Bạn không có quyền xuất báo cáo");
-                return;
-            }
+            
             txtTongTienNhap.Clear();
             txtTongTienTraHang.Clear();
             txtTongTienXuat.Clear();

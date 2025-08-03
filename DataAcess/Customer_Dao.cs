@@ -21,7 +21,7 @@ namespace DataAcess
         }
         public DataTable Customer_GetByChiNhanh(int ChiNhanhID = 0, string Fields = "Customer_Name,Customer_ID", int Group_Customer = 0)
         {
-            string sql = "Select " + Fields + " From TIENTIEN_QLBH_Customer Where ChiNhanhID=@ChiNhanhID And (Group_Customer=@Group_Customer Or @Group_Customer=0)";
+            string sql = "Select " + Fields + " From TIENTIEN_QLBH_Customer Where (Group_Customer=@Group_Customer Or @Group_Customer=0)";
             return SqlHelper.ExecuteDataset(Connection.GetConnectString(), CommandType.Text, sql, new SqlParameter("@ChiNhanhID", ChiNhanhID), new SqlParameter("@Group_Customer", Group_Customer)).Tables[0];
         }
         public DataTable Customer_GetByNumberPhone(string Phone, int ChiNhanhID)

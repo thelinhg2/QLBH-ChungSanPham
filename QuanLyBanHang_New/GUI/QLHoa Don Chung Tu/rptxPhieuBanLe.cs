@@ -64,7 +64,7 @@ namespace QuanLyBanHang_New
             }
             int Customer_ID = 0;
             int.TryParse(GetCurrentColumnValue("Customer_ID").ToString(), out Customer_ID);
-            DataTable tbThongTinKhachHang = new Customer_Dao().Customer_ThongTinKhachHang(Customer_ID);
+            //DataTable tbThongTinKhachHang = new Customer_Dao().Customer_ThongTinKhachHang(Customer_ID);
             //lblSoDon.Text = tbThongTinKhachHang.Rows[0]["TotalOrder"] + "";
             //lblNhomKhachHang.Text = tbThongTinKhachHang.Rows[0]["GroupCustomer"] + "";
 

@@ -6,6 +6,7 @@ using Dto;
 using System.Data;
 using Microsoft.ApplicationBlocks.Data;
 using System.Data.SqlClient;
+using Business;
 
 namespace DataAcess
 {
@@ -108,7 +109,7 @@ namespace DataAcess
           {
               denNgay = new DateTime(9999, 1, 1);
           }
-          return SqlHelper.ExecuteDataset(Connection.GetConnectString(), "TIENTIEN_QLBH_ReturnWarehouse_ReportByCustomerID", CustomerID,tuNgay,denNgay).Tables[0];
+          return SqlHelper.ExecuteDataset(Connection.GetConnectString(), "TIENTIEN_QLBH_ReturnWarehouse_ReportByCustomerID", CustomerID,tuNgay,denNgay,Config.ChiNhanhID).Tables[0];
 
       }
       public DataTable ReturnWarehouse_ReportByDate(DateTime FromDate, DateTime ToDate, int Form_Payment, int UserID = -1, int ChiNhanhID = 0, string donViVanChuyenCode = "0", string laiXeCode = "0")
